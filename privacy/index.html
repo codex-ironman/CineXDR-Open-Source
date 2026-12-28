@@ -1,58 +1,53 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CineXDR Player: privacy policy</title><meta name="description" content="What CineXDR Player stores on your PC, what it sends and to whom">
+<title>CineXDR Player: privacy policy</title><meta name="description" content="What CineXDR Player keeps on your PC, and what it sends to whom">
 <style>
-:root{color-scheme:dark}body{margin:0;background:#08131f;color:#e3ebf5;font:16px/1.6 "Segoe UI",system-ui,sans-serif}main{max-width:820px;margin:auto;padding:48px 16px 80px}
-h1{font-size:2rem;margin:0 0 8px}h2{margin:40px 0 8px;font-size:1.25rem}a{color:#b79bff}p{margin:8px 0}li{margin:6px 0}.wide{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid #20364c;vertical-align:top}code{color:#aabcd0}
+:root{color-scheme:dark}body{margin:0;background:#08131f;color:#e3ebf5;font:16px/1.6 "Segoe UI",system-ui,sans-serif}main{max-width:760px;margin:auto;padding:48px 16px 80px}
+h1{font-size:2rem;margin:0 0 8px}h2{margin:36px 0 8px;font-size:1.25rem}a{color:#b79bff}p{margin:8px 0}li{margin:6px 0}
 .short{border:1px solid #33507a;border-radius:12px;padding:12px 18px;margin:20px 0;background:#0b1929}
 </style></head><body><main>
 <h1>Privacy policy</h1>
 <p>CineXDR Player for Windows. Valid from 28 December 2026.</p>
-<div class="short"><p><strong>In short:</strong> CineXDR Player has no account, no advertising and no usage tracking. We, the publisher, run no server for it and receive no data from the app. What it remembers stays on your PC. It connects only to the servers, websites and services that you use in it.</p></div>
+<div class="short"><p><strong>In short:</strong> no account, no advertising, no usage tracking. We, the publisher, receive no data from the app. What it remembers stays on your PC, and it connects only to the servers, websites and services you use in it.</p></div>
 
 <h2>What stays on your PC</h2>
-<p>The app keeps these in your Windows account, in <code>%LOCALAPPDATA%\Mkvplex</code>. The Microsoft Store version can keep them in the app's own data folder.</p>
-<div class="wide"><table>
-<tr><th>What</th><th>Why</th><th>How it is kept</th></tr>
-<tr><td>Up to 30 recently played videos: file or link, name, position</td><td>To go on where you stopped</td><td>Encrypted for your Windows account</td></tr>
-<tr><td>Media servers: address, user name, password or sign-in token, a random device number</td><td>To connect again</td><td>Password or token encrypted for your Windows account; the rest as plain text</td></tr>
-<tr><td>Your OMDb key, if you enter one</td><td>Film titles and posters</td><td>Encrypted for your Windows account</td></tr>
-<tr><td>Settings, music folders, song lists</td><td>To work as you chose</td><td>Plain text</td></tr>
-<tr><td>Saved pages and up to 12 last visited pages</td><td>To open them again. The last visited pages can be turned off in Settings</td><td>Plain text</td></tr>
-<tr><td>Browser data: cookies, sign-ins, site data, extensions</td><td>So websites work as in a browser</td><td>By Microsoft Edge WebView2, in the folder <code>Web</code></td></tr>
-<tr><td>Allowed phones: name and a fingerprint of their key</td><td>Phone remote</td><td>The key itself is not kept</td></tr>
-<tr><td>A technical log of playback, at most about 8 MB</td><td>To find faults</td><td>Plain text. It is made to leave out video links and passwords; an error message can name a file or server. The app never sends it</td></tr>
-</table></div>
-<p>Online video is held in memory while it plays. If you choose the SSD cache in Settings, a temporary file is used and removed when the video closes.</p>
-
-<h2>What leaves your PC, and to whom</h2>
 <ul>
-<li><strong>Your media servers and network folders</strong> (such as Jellyfin, Emby, Plex, Navidrome, WebDAV, SMB, FTP, SFTP, DLNA): your sign-in and requests go to the server you entered. A Jellyfin, Emby or Plex server is also told what you play and how far, as its own apps do. If the server address uses plain <code>http</code> or FTP, others on the network could read this.</li>
-<li><strong>Links and websites you open</strong>: the site sees your internet address and the usual browser information, as in any browser. When a video from a site plays in CineXDR, the server of the video can also get the address of that site and the cookies this server has set itself, if it needs them to allow the video.</li>
-<li><strong>Search</strong>: words you type in the browser's search go to the search engine chosen in Settings (Google, Bing or DuckDuckGo).</li>
-<li><strong>Browser engine</strong>: pages are shown by Microsoft Edge WebView2. Microsoft may receive data for it, for example for its protection against dangerous sites. See the <a href="https://privacy.microsoft.com/privacystatement">Microsoft privacy statement</a>.</li>
-<li><strong>OMDb</strong>, only if you turn on matched posters and enter your own key: titles and years taken from file names, and your key, go to <a href="https://www.omdbapi.com">omdbapi.com</a>.</li>
-<li><strong>Extensions</strong>: if you add a browser extension from Microsoft Edge, the app copies its files from your Edge profile, only when you ask. It does not read your Edge passwords or history. What an extension does is covered by its maker's own policy.</li>
-<li><strong>Buttons that open other programs</strong>, such as the Microsoft Store, our Telegram group or this website: their own policies apply there.</li>
+<li>Recently played videos and where you stopped</li>
+<li>Media servers you add, with your sign-in</li>
+<li>Settings, music folders, saved and recently visited pages</li>
+<li>Browser data, such as cookies and website sign-ins</li>
+<li>Phones you allow as a remote</li>
+<li>A technical log for finding faults. The app never sends it</li>
+</ul>
+<p>Passwords and sign-in tokens of your media servers, and the list of recently played videos, are encrypted for your Windows account.</p>
+
+<h2>What leaves your PC</h2>
+<ul>
+<li><strong>Your media servers and network folders</strong> get your sign-in and requests. Jellyfin, Emby and Plex are also told what you play and how far.</li>
+<li><strong>Websites and links you open</strong> get what any browser sends them, such as your internet address and their own cookies. This also applies when their video plays in CineXDR.</li>
+<li><strong>Your search engine</strong> (Google, Bing or DuckDuckGo, as you choose) gets the words you search for.</li>
+<li><strong>Microsoft</strong> may receive data for the browser part, Microsoft Edge WebView2: <a href="https://privacy.microsoft.com/privacystatement">Microsoft privacy statement</a>.</li>
+<li><strong><a href="https://www.omdbapi.com">OMDb</a></strong> gets film titles and your own key, only if you turn on matched posters.</li>
+<li><strong>Browser extensions</strong> you add follow their makers' own policies.</li>
 </ul>
 
 <h2>Phone remote</h2>
-<p>The phone remote is on by default and can be turned off in Settings. A phone in your local network that asks for players gets the name of this PC and whether a video is open. Only a phone you allow on this PC can see the title and control playback. Requests from outside the local network are refused. The connection inside your network is not encrypted.</p>
+<p>Off until you turn it on in Settings. It works only in your local network. Phones there can find this PC by its name; only a phone you allow on this PC can see what plays and control it.</p>
 
-<h2>Your choices</h2>
+<h2>Delete your data</h2>
 <ul>
 <li>Recently played: <em>Clear</em> on the home page.</li>
-<li>Browser: <em>Sign out of all websites</em> in Settings removes sign-ins, cookies, passwords and history.</li>
-<li>Servers and phones: remove them where you added them.</li>
-<li>Everything: close the app and delete the folder <code>%LOCALAPPDATA%\Mkvplex</code>. For the Store version, use <em>Reset</em> or uninstall it in Windows Settings.</li>
+<li>Browser: <em>Sign out of all websites</em> in Settings.</li>
+<li>Everything, Microsoft Store version: <em>Reset</em> or uninstall the app in Windows Settings.</li>
+<li>Everything, portable version: ask us below how to remove its data folder.</li>
 </ul>
-<p>Because we receive no data from the app, we have none that we could show, correct, sell or delete.</p>
+<p>We have no data from the app that we could show, correct, sell or delete.</p>
 
 <h2>Children</h2>
-<p>The app is not aimed at children, and we do not knowingly collect data from anyone. The built-in browser can open any website.</p>
+<p>The app is not aimed at children. Its browser can open any website.</p>
 
-<h2>This website and the Microsoft Store</h2>
-<p>This page is hosted by GitHub Pages; GitHub may record visitors' internet addresses. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. If you get the app from the Microsoft Store, Microsoft handles the download, reviews and its own statistics, and may show us summaries and crash reports without your name.</p>
+<h2>Website and Microsoft Store</h2>
+<p>This page is hosted by GitHub, which may record visitors' internet addresses: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. For the Store version, Microsoft handles the download and may show us statistics and crash reports without your name.</p>
 
 <h2>Changes and contact</h2>
 <p>If the app starts to handle data in another way, this page is changed first, with a new date. Questions: <a href="https://github.com/codex-ironman/CineXDR-Open-Source/issues">write to us on GitHub</a> (public, so please leave out personal details) or in our Telegram group, linked in the app's Settings.</p>
